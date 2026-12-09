@@ -1,20 +1,20 @@
 {
-  "name": "nbval",
-  "package": "nbval",
-  "version": "1.0.0",
-  "title": "مكتبة nbval — مكتبة nbval للغة APL للغة APL",
-  "description": "مكتبة nbval للغة APL. كلمات عربية للغة APL تلف حزمة nbval.",
-  "entry": "nbval_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nbval"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nbval"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nbval"
+ "name": "nbval",
+ "package": "nbval",
+ "version": "1.0.0",
+ "title": "مكتبة nbval للغة APL",
+ "description": "مكتبة nbval للغة APL. كلمات عربية للغة APL تلف حزمة nbval.",
+ "entry": "nbval_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nbval"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nbval"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nbval"
 }
