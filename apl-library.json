@@ -3,7 +3,7 @@
  "package": "nbval",
  "version": "1.0.0",
  "title": "مكتبة nbval للغة APL",
- "description": "مكتبة nbval للغة APL. كلمات عربية للغة APL تلف حزمة nbval.",
+ "description": "التحقق من دفاتر Jupyter داخل pytest بأسماء عربية: تنفيذ الخلايا وتنقية المخرجات.",
  "entry": "nbval_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
